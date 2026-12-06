@@ -1,0 +1,232 @@
+{
+  "fields": [
+    {
+      "field": "claim_number",
+      "value": "NWM-24-118306",
+      "quote": "NWM-24-118306",
+      "page": 1,
+      "box": [
+        0.7554,
+        0.0771,
+        0.12,
+        0.0122
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "policy_number",
+      "value": "PA-4471-0923",
+      "quote": "PA-4471-0923",
+      "page": 1,
+      "box": [
+        0.1223,
+        0.1584,
+        0.1485,
+        0.0226
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "claimant_name",
+      "value": "Maria L. Okafor",
+      "quote": "Maria L. Okafor",
+      "page": 1,
+      "box": [
+        0.5285,
+        0.1651,
+        0.1585,
+        0.0257
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "phone",
+      "value": "(512) 555-0148",
+      "quote": "(512) 555-0148",
+      "page": 1,
+      "box": [
+        0.1208,
+        0.2037,
+        0.1615,
+        0.0226
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "email",
+      "value": "m.okafor@example.com",
+      "quote": "m.okafor@example.com",
+      "page": 1,
+      "box": [
+        0.5231,
+        0.2128,
+        0.2185,
+        0.0257
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "date_of_loss",
+      "value": "11/28/2026",
+      "quote": "11/28/2026",
+      "page": 1,
+      "box": [
+        0.1162,
+        0.2838,
+        0.1238,
+        0.0184
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "time_of_loss",
+      "value": "5:40 PM",
+      "quote": "5:40 PM",
+      "page": 1,
+      "box": [
+        0.3831,
+        0.2887,
+        0.0785,
+        0.0196
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "location",
+      "value": "Lamar Blvd & W 38th St, Austin TX",
+      "quote": "Lamar Blvd & W 38th St, Austin TX",
+      "page": 1,
+      "box": [
+        0.5938,
+        0.2936,
+        0.36,
+        0.0257
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "vehicle",
+      "value": "2021 Honda Civic",
+      "quote": "2021 Honda Civic",
+      "page": 1,
+      "box": [
+        0.1162,
+        0.3291,
+        0.1246,
+        0.0202
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "licence_plate",
+      "value": "TX KDR-4819",
+      "quote": "TX KDR-4819",
+      "page": 1,
+      "box": [
+        0.5223,
+        0.3376,
+        0.1431,
+        0.0239
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "what_happened",
+      "value": "Stopped at red light, rear-ended by a pickup truck. Rear bumper and trunk lid damaged.",
+      "quote": "Stopped at red light, rear-ended by a pickup truck. Rear bumper and trunk lid damaged.",
+      "page": 1,
+      "box": [
+        0.1115,
+        0.3798,
+        0.5123,
+        0.052
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "police_report_filed",
+      "value": true,
+      "quote": null,
+      "page": null,
+      "box": null,
+      "confidence": null
+    },
+    {
+      "field": "police_report_number",
+      "value": "APD 26-1183392",
+      "quote": "APD 26-1183392",
+      "page": 1,
+      "box": [
+        0.5154,
+        0.4685,
+        0.1838,
+        0.0245
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "anyone_injured",
+      "value": false,
+      "quote": null,
+      "page": null,
+      "box": null,
+      "confidence": null
+    },
+    {
+      "field": "other_driver_insured",
+      "value": "Yes",
+      "quote": null,
+      "page": null,
+      "box": null,
+      "confidence": null
+    },
+    {
+      "field": "repair_estimate_usd",
+      "value": 3870.0,
+      "quote": "3,870.00",
+      "page": 1,
+      "box": [
+        0.11,
+        0.5713,
+        0.1008,
+        0.0226
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "repair_shop",
+      "value": "Burnet Road Collision",
+      "quote": "Burnet Road Collision",
+      "page": 1,
+      "box": [
+        0.5085,
+        0.5853,
+        0.22,
+        0.0153
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "date_signed",
+      "value": "12/01/2026",
+      "quote": "12/01/2026",
+      "page": 1,
+      "box": [
+        0.6361,
+        0.6722,
+        0.1208,
+        0.0202
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "signed",
+      "value": true,
+      "quote": null,
+      "page": null,
+      "box": null,
+      "confidence": null
+    }
+  ],
+  "checks": []
+}
