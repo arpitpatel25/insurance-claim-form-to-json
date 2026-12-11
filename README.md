@@ -40,3 +40,8 @@ Change the `ClaimForm` fields to match your own form; the descriptions tell the 
 Related: [contract key terms with a source for every value](https://gist.github.com/arpitpatel25/ea5f0051aaced483a62077cf681797c6),
 [invoice to JSON](https://github.com/arpitpatel25/invoice-to-json-with-citations),
 [bank statement to CSV](https://github.com/arpitpatel25/bank-statement-to-csv).
+
+Guides: [OCR for scanned documents and handwriting](https://readanydoc.com/docs/use-cases/scanned-documents/),
+[show where an extracted value came from on the page](https://readanydoc.com/docs/use-cases/show-source-on-page/),
+[the Extract guide](https://readanydoc.com/docs/guides/extract/).
+
